@@ -8,11 +8,11 @@ weight = 0
 tags = ["academic", "course"]
 +++
 
-**Course Title :** Desing of Structures
-+ **keywords:** Structural system ; structure principles ; tectonics ; expressivity of form ; construction history ; statics.
-**Niveau :** Licence/Bachelor II
-**Type :** Ex Cathedrae
-**Length :** 8h (+ TD)
+**Course Title :** Desing of Structures  
+**Keywords:** Structural system ; structure principles ; tectonics ; expressivity of form ; construction history ; statics.  
+**Niveau :** Licence/Bachelor II  
+**Type :** Ex Cathedrae  
+**Length :** 8h (+ TD)  
 
 <!-- Résumé -->
 Whether visible or concealed, massive or slender, a built work's structure shapes the design of the space as much as it sets its volumes. This course proposes a journey through the common structural systems following four modes of redirecting loads and forces: form, vector, section and surface (H. Engels, 19xx); transforming familiar principles of statics into design tools.

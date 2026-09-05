@@ -8,11 +8,11 @@ weight = 0
 tags = ["académique", "cours"]
 +++
 
-**Titre de l'enseignement :** Concevoir des Structures
-+ **mots-clefs:** Systèmes structurels ; principes structurels ; tectonique ; expressivité de la forme ; histoire de la construction ; statique.
-**Niveau :** License II
-**Type de cours :** Ex Cathedrae
-**Durée :** 8h (+ TD)
+**Titre de l'enseignement :** Concevoir des Structures  
+**Mots-clefs:** Systèmes structurels ; principes structurels ; tectonique ; expressivité de la forme ; histoire de la construction ; statique.  
+**Niveau :** License II  
+**Type de cours :** Ex Cathedrae  
+**Durée :** 8h (+ TD)  
 
 <!-- Résumé -->
 Visible ou dissimulée, massive ou élancée, la structure d'un bâtiment accompagne le dessin de ses espaces autant qu'elle en conditionne les volumes. Ce cours propose un parcours parmi les systèmes structurels usuels suivant quatre modes de redirection des efforts: forme, vecteur, section, surface (H.Engels, 19xx) ; transformant les principes statiques déjà connus en outils de conception.
