@@ -40,6 +40,6 @@ Le cours _Méthodes de relevé en architecture_ introduit la pratique du relevé
 - Saint-Aubin, Jean-Paul, et Inventaire général des monuments et des richesses artistiques de la France. _Le relevé et la représentation de l’architecture._ Paris : Association Études, loisirs et patrimoine, 1992.
 
 ## Credits
-Conceptualisation, Curriculum, Contenu, Coordination, [Livraison] (**AG**)
+Conceptualisation, Curriculum, Contenu, Coordination, [Livraison] (**A. Gros**)
 
 [^1]: Ce cours et les Travaux Pratiques attenants sont en lien avec un atelier de projet ayant pour sujet une intervention sur l'existant.

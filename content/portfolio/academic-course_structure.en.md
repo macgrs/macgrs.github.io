@@ -61,4 +61,4 @@ Written examination at the end of the semester.
 + Von Meiss, Pierre. _De la forme au lieu. Une introduction à l’étude de l’architecture._ 5th éd. Presses Polytechniques et Universitaires Romandes (PPUR), 1993.
 
 ## Credits
-Conceptualisation, Curriculum, Contents, Coordination, Delivery (**AG**)
+Conceptualisation, Curriculum, Contents, Coordination, Delivery (**A. Gros**)

@@ -5,7 +5,7 @@ image = "https://res.cloudinary.com/f0prauim/image/upload/v1788640930/cours-rele
 date = "2020-04-01T18:25:22+05:30"
 title = "Course, Survey Methods in Architecture"
 weight = 0
-tags = ["académic", "course"]
+tags = ["academic", "course"]
 +++
 
 
@@ -47,6 +47,6 @@ Written examination at the end of the semester.
 - Saint-Aubin, Jean-Paul, et Inventaire général des monuments et des richesses artistiques de la France. _Le relevé et la représentation de l’architecture._ Paris : Association Études, loisirs et patrimoine, 1992.
 
 ## Credits
-Conceptualisation, Curriculum, Contents, Coordination, Delivery (**AG**)
+Conceptualisation, Curriculum, Contents, Coordination, Delivery (**A. Gros**)
 
 [^1]: This course and the associated practical sessions are linked with to project studio focusing on an intervention on an existing building.
