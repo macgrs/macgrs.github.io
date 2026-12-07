@@ -1,5 +1,6 @@
 /static/img
 /static/doc
+_wip*
 
 # Generated files by hugo
 /public/

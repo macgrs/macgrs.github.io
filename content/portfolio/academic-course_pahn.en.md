@@ -60,7 +60,7 @@ The subject choice for short papers and master thesis are free. Nevertheless, a 
 
 
 ## Credits
-Conceptualisation, Curriculum, Contents, Coordination, [delivery] (M. Bagnéris et I. Fasse-Calvet, 2015-18) ; (I. Fasse-Calvet et **A.Gros**, 2019-21) ; (F.Bertrand et I. Fasse-Calvet, 2021-23)
+Conceptualisation, Curriculum, Contents, Coordination, Delivery (M. Bagnéris et I. Fasse-Calvet, 2015-18) ; (I. Fasse-Calvet et **A.Gros**, 2019-21) ; (F.Bertrand et I. Fasse-Calvet, 2021-23)
 
 ### Speakers
 + Philippe Bromblet, Geologist (CICRP) ;

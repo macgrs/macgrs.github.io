@@ -3,7 +3,7 @@ showonlyimage = true
 draft = false
 image = "https://res.cloudinary.com/f0prauim/image/upload/v1786369182/reperage_Fig13-viewer-restitution.png"
 date = "2023-11-05T18:25:22+05:30"
-title = "Repérage spatio-temporel des claveaux des nervures des voûtes effondrées de Notre-Dame de Paris"
+title = "Relocation of Notre-Dame de Paris collapsed vault' stones in time and space"
 weight = 0
 tags = ["academic"]
 +++
